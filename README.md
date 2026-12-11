@@ -190,7 +190,7 @@
 
 * [ZToolsCenter/ZTools](https://github.com/ZToolsCenter/ZTools) - An open-source implementation of uTools, a high-performance, scalable application launcher and plugin platform | Supports macOS and Windows, 一个高性能、可扩展的应用启动器和插件平台  uTools 的开源实现 | 支持 macOS 和 Windows
 
-* [huangkaoya/ts-redalert2](https://github.com/huangkaoya/ts-redalert2) - “红色警戒2”网页仿版源代码 Red Alert2 Source Code. 基本实现了功能复刻，而且可以平替一些商业化项目
+* [huangkaoya/ts-redalert2](https://github.com/huangkaoya/ts-redalert2) - “红色警戒2”“尤里的复仇”网页仿版源代码 Red Alert2 & Yuri‘s Remaster Source Code. 基本实现了功能复刻，而且可以平替一些商业化项目
 
 * [Martian-Engineering/lossless-claw](https://github.com/Martian-Engineering/lossless-claw) - Lossless Claw — LCM (Lossless Context Management) plugin for OpenClaw
 
