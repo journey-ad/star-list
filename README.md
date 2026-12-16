@@ -391,7 +391,7 @@
 
 * [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) - AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.
 
-* [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨
+* [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨
 
 * [Dataojitori/nocturne\_memory](https://github.com/Dataojitori/nocturne_memory) - A lightweight, rollbackable, and visual Long-Term Memory Server for MCP Agents. Say goodbye to Vector RAG and amnesia. Empower your AI with persistent, graph-like structured memory across any model, session, or tool. Drop-in replacement for OpenClaw.
 
@@ -759,7 +759,7 @@
 
 * [ZToolsCenter/ZTools](https://github.com/ZToolsCenter/ZTools) - An open-source implementation of uTools, a high-performance, scalable application launcher and plugin platform | Supports macOS and Windows, 一个高性能、可扩展的应用启动器和插件平台  uTools 的开源实现 | 支持 macOS 和 Windows
 
-* [huangkaoya/ts-redalert2](https://github.com/huangkaoya/ts-redalert2) - “红色警戒2”“尤里的复仇”网页仿版源代码 Red Alert2 & Yuri‘s Remaster Source Code. 基本实现了功能复刻，而且可以平替一些商业化项目
+* [huangkaoya/ts-redalert2](https://github.com/huangkaoya/ts-redalert2) - 红色警戒2（红警2）开源网页版 RTS 引擎，支持遭遇战、录像和弹幕互动，尤里的复仇适配中。用 Vite 快速调试 Three.js 特效，面向大地图与万级单位场景优化。Open-source TypeScript RTS engine for Command & Conquer: Red Alert 2 (RA2). Browser reimplementation with Three.js, WebGL and React. Yuri's Revenge (YR) support is in development.
 
 * [Martian-Engineering/lossless-claw](https://github.com/Martian-Engineering/lossless-claw) - Lossless Claw — LCM (Lossless Context Management) plugin for OpenClaw
 
