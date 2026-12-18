@@ -2173,7 +2173,7 @@
 
 * [LSPosed/LSPrivilege](https://github.com/LSPosed/LSPrivilege) -
 
-* [tsunehimatoi/psd2live](https://github.com/tsunehimatoi/psd2live) - Turn layered PSDs into editable Live2D models — automatic rigging, mesh/deformer generation, physics, animation, and .cmo3/ .moc3 export.
+* [tsunehimatoi/psd2live](https://github.com/tsunehimatoi/psd2live) - The free and open-source 2D rigging & animation suite — desktop editor, headless Agent engine, embeddable runtime, and Cubism-compatible export.
 
 * [journey-ad/GhostLaunch](https://github.com/journey-ad/GhostLaunch) - GhostLaunch 是一款以计算器为伪装的 Android 应用隐藏启动工具
 
