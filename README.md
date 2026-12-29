@@ -259,7 +259,7 @@
 
 * [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) - real time face swap and one-click video deepfake with only a single image
 
-* [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) - See, hear and speak while thinking and acting.
+* [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) - See, listen, and speak while thinking and acting.
 
 * [opendatalab/MinerU](https://github.com/opendatalab/MinerU) - Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 
@@ -2545,7 +2545,7 @@
 
 ## Zig
 
-* [NilsIrl/dockerc](https://github.com/NilsIrl/dockerc) - container image to single executable compiler
+* [nilsirl/dockerc](https://github.com/nilsirl/dockerc) - container image to single executable compiler
 
 ## SCSS
 
